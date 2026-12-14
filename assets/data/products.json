@@ -1,8 +1,7 @@
 {
   "status": "success",
   "meta": {
-    "title": "Mini Katalog – Spor Mağazası Demo Verisi",
-    "description": "Eğitim ve demo amaçlıdır. Görseller DummyJSON (dummyjson.com) kaynağındandır.",
+    "title": "Mini Katalog",
     "count": 16
   },
   "data": [
@@ -13,11 +12,15 @@
       "category": "Ayakkabı",
       "tagline": "Efsane basketbol klasiği.",
       "description": "Kırmızı ve siyah renkleriyle ikonik Air Jordan 1, sahadan sokağa uzanan bir efsane. Deri üst yüzeyi dayanıklılık sağlarken, Air yastıklama teknolojisi her adımda konfor sunar. Yüksek bilekli tasarımı ayak bileğini destekler.",
-      "price": 4999.90,
+      "price": 4999.9,
       "rating": 4.8,
       "stock": 7,
       "image": "assets/images/air_jordan_1.webp",
-      "specs": {"Taban": "Kauçuk", "Üst": "Deri", "Bilek": "Yüksek"}
+      "specs": {
+        "Taban": "Kauçuk",
+        "Üst": "Deri",
+        "Bilek": "Yüksek"
+      }
     },
     {
       "id": 2,
@@ -26,11 +29,15 @@
       "category": "Ayakkabı",
       "tagline": "Retro koşu, modern konfor.",
       "description": "80'lerin koşu ayakkabılarından ilham alan Future Rider, hafif yapısı ve yumuşak tabanıyla gün boyu rahatlık sağlar. Süet ve file karışımı üst yüzeyi nefes alır, renkli detaylarıyla her kombine enerji katar.",
-      "price": 2899.90,
+      "price": 2899.9,
       "rating": 4.9,
       "stock": 90,
       "image": "assets/images/puma_future_rider.webp",
-      "specs": {"Taban": "EVA", "Üst": "Süet + File", "Ağırlık": "290 g"}
+      "specs": {
+        "Taban": "EVA",
+        "Üst": "Süet + File",
+        "Ağırlık": "290 g"
+      }
     },
     {
       "id": 3,
@@ -39,11 +46,15 @@
       "category": "Ayakkabı",
       "tagline": "Sokak stilinin yeni yüzü.",
       "description": "Beyaz ve kırmızı renklerin uyumuyla öne çıkan bu spor ayakkabı, hem antrenmanda hem günlük hayatta şıklığı korur. Kalın tabanı darbe emilimini artırır, bağcıklı yapısı ayağı sıkıca sarar.",
-      "price": 3799.90,
+      "price": 3799.9,
       "rating": 4.7,
       "stock": 17,
       "image": "assets/images/sneakers_off_white.webp",
-      "specs": {"Taban": "Kauçuk", "Üst": "Sentetik", "Kullanım": "Günlük"}
+      "specs": {
+        "Taban": "Kauçuk",
+        "Üst": "Sentetik",
+        "Kullanım": "Günlük"
+      }
     },
     {
       "id": 4,
@@ -52,11 +63,15 @@
       "category": "Ayakkabı",
       "tagline": "Sahada maksimum tutuş.",
       "description": "Toprak ve çim sahalar için tasarlanan krampon, metal olmayan dişleriyle güçlü tutuş sağlar. Hafif yapısı hızlı çıkışlara yardımcı olur, yastıklı iç tabanı uzun maçlarda bile konforu korur.",
-      "price": 2499.90,
+      "price": 2499.9,
       "rating": 3.9,
       "stock": 12,
       "image": "assets/images/baseball_cleats.webp",
-      "specs": {"Diş": "Kalıp", "Zemin": "Toprak / Çim", "Üst": "Sentetik"}
+      "specs": {
+        "Diş": "Kalıp",
+        "Zemin": "Toprak / Çim",
+        "Üst": "Sentetik"
+      }
     },
     {
       "id": 5,
@@ -65,11 +80,15 @@
       "category": "Top",
       "tagline": "Her potada güvenilir sekme.",
       "description": "Resmi ölçülerdeki bu basketbol topu, kaymaz yüzeyi sayesinde dripling ve şutlarda üstün kontrol sağlar. Hem kapalı salonda hem açık sahada kullanılabilir.",
-      "price": 649.90,
+      "price": 649.9,
       "rating": 4.7,
       "stock": 75,
       "image": "assets/images/basketbol_topu.webp",
-      "specs": {"Boyut": "7 numara", "Malzeme": "Kompozit deri", "Zemin": "İç / Dış"}
+      "specs": {
+        "Boyut": "7 numara",
+        "Malzeme": "Kompozit deri",
+        "Zemin": "İç / Dış"
+      }
     },
     {
       "id": 6,
@@ -78,11 +97,15 @@
       "category": "Top",
       "tagline": "Dikişsiz yapı, isabetli şut.",
       "description": "Isıl yapıştırma tekniğiyle üretilen futbol topu, su almaz ve uçuşta dengesini korur. Antrenman ve maçlar için ideal, çim ve halı sahada aynı performansı gösterir.",
-      "price": 799.90,
+      "price": 799.9,
       "rating": 4.3,
       "stock": 96,
       "image": "assets/images/futbol_topu.webp",
-      "specs": {"Boyut": "5 numara", "Malzeme": "PU", "Dikiş": "Termo bağlı"}
+      "specs": {
+        "Boyut": "5 numara",
+        "Malzeme": "PU",
+        "Dikiş": "Termo bağlı"
+      }
     },
     {
       "id": 7,
@@ -91,11 +114,15 @@
       "category": "Top",
       "tagline": "Yumuşak dokunuş, net pas.",
       "description": "Yumuşak yüzeyli voleybol topu, manşet ve smaçlarda elleri yormaz. Hafif yapısı sayesinde hem salon hem plaj voleybolunda rahatlıkla kullanılabilir.",
-      "price": 549.90,
+      "price": 549.9,
       "rating": 3.8,
       "stock": 0,
       "image": "assets/images/voleybol_topu.webp",
-      "specs": {"Boyut": "5 numara", "Ağırlık": "270 g", "Zemin": "Salon / Plaj"}
+      "specs": {
+        "Boyut": "5 numara",
+        "Ağırlık": "270 g",
+        "Zemin": "Salon / Plaj"
+      }
     },
     {
       "id": 8,
@@ -104,11 +131,15 @@
       "category": "Top",
       "tagline": "Uzun paslar için tasarlandı.",
       "description": "Belirgin dikişleri ve tutuş dokusu sayesinde sağlam kavrama sunar. Spiral atışlarda dengeli uçuş sağlayan oval formuyla antrenmanların vazgeçilmezi.",
-      "price": 899.90,
+      "price": 899.9,
       "rating": 4.9,
       "stock": 53,
       "image": "assets/images/amerikan_futbolu_topu.webp",
-      "specs": {"Boyut": "Resmi", "Malzeme": "Deri", "Yaş": "14+"}
+      "specs": {
+        "Boyut": "Resmi",
+        "Malzeme": "Deri",
+        "Yaş": "14+"
+      }
     },
     {
       "id": 9,
@@ -117,11 +148,15 @@
       "category": "Top",
       "tagline": "Her sette aynı sıçrama.",
       "description": "Basınçlı tenis topları, toprak ve sert kortta tutarlı sıçrama sağlar. Dayanıklı keçe kaplaması uzun süre form kaybetmez.",
-      "price": 249.90,
+      "price": 249.9,
       "rating": 4.1,
       "stock": 28,
       "image": "assets/images/tenis_topu.webp",
-      "specs": {"Adet": "3", "Tip": "Basınçlı", "Kort": "Tüm kortlar"}
+      "specs": {
+        "Adet": "3",
+        "Tip": "Basınçlı",
+        "Kort": "Tüm kortlar"
+      }
     },
     {
       "id": 10,
@@ -130,11 +165,15 @@
       "category": "Top",
       "tagline": "Daha uzun, daha düz.",
       "description": "Aerodinamik çukur yapısı sayesinde rüzgarda bile düz bir uçuş çizgisi sunar. İki katmanlı yapısı mesafe ve kontrolü dengeler.",
-      "price": 189.90,
+      "price": 189.9,
       "rating": 4.3,
       "stock": 84,
       "image": "assets/images/golf_topu.webp",
-      "specs": {"Katman": "2", "Çukur": "332", "Seviye": "Başlangıç"}
+      "specs": {
+        "Katman": "2",
+        "Çukur": "332",
+        "Seviye": "Başlangıç"
+      }
     },
     {
       "id": 11,
@@ -143,11 +182,15 @@
       "category": "Ekipman",
       "tagline": "Güç ve kontrol bir arada.",
       "description": "Hafif alüminyum gövdeli tenis raketi, geniş vuruş alanı sayesinde başlangıç ve orta seviye oyunculara affedici bir his sunar. Kaymaz sapı uzun maçlarda tutuşu korur.",
-      "price": 1799.90,
+      "price": 1799.9,
       "rating": 4.0,
       "stock": 6,
       "image": "assets/images/tenis_raketi.webp",
-      "specs": {"Ağırlık": "280 g", "Kafa": "105 in²", "Gövde": "Alüminyum"}
+      "specs": {
+        "Ağırlık": "280 g",
+        "Kafa": "105 in²",
+        "Gövde": "Alüminyum"
+      }
     },
     {
       "id": 12,
@@ -156,11 +199,15 @@
       "category": "Ekipman",
       "tagline": "Fairway'de hassas vuruş.",
       "description": "Çelik şaftlı demir golf sopası, orta mesafe vuruşlarda yüksek isabet sağlar. Geniş yüz tasarımı merkez dışı vuruşlarda bile mesafe kaybını azaltır.",
-      "price": 2299.90,
+      "price": 2299.9,
       "rating": 4.4,
       "stock": 90,
       "image": "assets/images/golf_sopasi.webp",
-      "specs": {"Şaft": "Çelik", "Numara": "7 Iron", "El": "Sağ"}
+      "specs": {
+        "Şaft": "Çelik",
+        "Numara": "7 Iron",
+        "El": "Sağ"
+      }
     },
     {
       "id": 13,
@@ -169,11 +216,15 @@
       "category": "Ekipman",
       "tagline": "Her topu güvenle yakala.",
       "description": "Gerçek deri beyzbol eldiveni, derin cebi sayesinde topu sıkıca tutar. Ayarlanabilir bilek kayışıyla elinize tam oturur.",
-      "price": 999.90,
+      "price": 999.9,
       "rating": 4.0,
       "stock": 22,
       "image": "assets/images/beyzbol_eldiveni.webp",
-      "specs": {"Malzeme": "Deri", "Boyut": "11.5 inç", "Pozisyon": "İç saha"}
+      "specs": {
+        "Malzeme": "Deri",
+        "Boyut": "11.5 inç",
+        "Pozisyon": "İç saha"
+      }
     },
     {
       "id": 14,
@@ -182,11 +233,15 @@
       "category": "Ekipman",
       "tagline": "Hafif gövde, güçlü vuruş.",
       "description": "Alüminyum alaşımlı beyzbol sopası, dengeli ağırlık dağılımıyla hızlı swing yapmanızı sağlar. Titreşim azaltan sapı ellerinizi korur.",
-      "price": 1199.90,
+      "price": 1199.9,
       "rating": 4.7,
       "stock": 16,
       "image": "assets/images/beyzbol_sopasi.webp",
-      "specs": {"Malzeme": "Alüminyum", "Uzunluk": "32 inç", "Sap": "Kauçuk"}
+      "specs": {
+        "Malzeme": "Alüminyum",
+        "Uzunluk": "32 inç",
+        "Sap": "Kauçuk"
+      }
     },
     {
       "id": 15,
@@ -195,11 +250,15 @@
       "category": "Ekipman",
       "tagline": "Bahçede kendi sahanı kur.",
       "description": "Çelik çember ve dayanıklı fileden oluşan basketbol potası seti, duvara veya direğe kolayca monte edilir. Hava koşullarına dayanıklı boyası uzun ömürlüdür.",
-      "price": 1499.90,
+      "price": 1499.9,
       "rating": 4.6,
       "stock": 43,
       "image": "assets/images/basketbol_cemberi.webp",
-      "specs": {"Çap": "45 cm", "Malzeme": "Çelik", "Montaj": "Duvar"}
+      "specs": {
+        "Çap": "45 cm",
+        "Malzeme": "Çelik",
+        "Montaj": "Duvar"
+      }
     },
     {
       "id": 16,
@@ -208,11 +267,15 @@
       "category": "Ekipman",
       "tagline": "Doğal tüy, doğal uçuş.",
       "description": "Kaz tüyünden üretilen badminton topları, profesyonel seviyede stabil ve öngörülebilir bir uçuş sunar. Mantar başlığı vuruşlarda net bir his verir.",
-      "price": 299.90,
+      "price": 299.9,
       "rating": 2.9,
       "stock": 95,
       "image": "assets/images/badminton_topu.webp",
-      "specs": {"Adet": "6", "Tüy": "Kaz", "Hız": "77"}
+      "specs": {
+        "Adet": "6",
+        "Tüy": "Kaz",
+        "Hız": "77"
+      }
     }
   ]
 }
